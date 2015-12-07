@@ -37,3 +37,29 @@ git clone https://github.com/CelesTek-Team/HexCraft.git .` (don't forget the '.'
     ```
 
 4. Open the terminal tab inside InteliJ and execute `gradlew setupDecompWorkspace idea --refresh-dependencies`
+
+
+***
+
+## Missing startup configurations
+**Minecraft Client**
+
+1. Run > Edit Configurations
+2. On the left side green **+** icon
+3. Application
+4. Set the following parameters
+    * Name: ```Minecraft Client```
+    * Main Class: ```GradleStart ```
+    * VM options:``` -Xincgc -Xmx1024M -Xms1024M```
+    * Working Directory: ```[Project Directory]\eclipse```
+
+**Minecraft Server**
+
+1. Run > Edit Configurations
+2. On the left side green **+** icon
+3. Application
+4. Set the following parameters
+    * Name: ```Minecraft Server```
+    * Main Class: ```GradleStart ```
+    * VM options:```-Xincgc -Dfml.ignoreInvalidMinecraftCertificates=true```
+    * Working Directory: ```[Project Directory]\eclipse```
