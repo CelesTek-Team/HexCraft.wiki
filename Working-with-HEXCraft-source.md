@@ -12,7 +12,7 @@ You'll have to grab a copy of Forge Mod Loader source, either one of the followi
 
 1. Extract the archive somewhere and open command line in that directory and run `gradlew setupDecompWorkspace --refresh-dependencies` 
 
-2. Open InteliJ IDEA and import forge as a project and close the IDE
+2. Open InteliJ IDEA and import forge as a project and close the IDE (using build.gradle file)
 
 3. Run `gradlew genIntellijRuns` in the command line
 
